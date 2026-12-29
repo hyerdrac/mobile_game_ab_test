@@ -4,8 +4,8 @@ This project is my **course project from my Statistical Analysis with Python cou
 
 ## Contrubition
 
-[Hakan Yerdraç](https://github.com/hyerdrac)
-[Yiğit Taha Ak](https://github.com/ytafk)
+- [Hakan Yerdraç](https://github.com/hyerdrac)
+- [Yiğit Taha Ak](https://github.com/ytafk)
 
 ## Project Overview
 
