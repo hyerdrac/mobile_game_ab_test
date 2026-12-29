@@ -2,6 +2,11 @@
 
 This project is my **course project from my Statistical Analysis with Python course at university**. The goal is to analyze how moving the first gate from **level 30 to level 40** in the mobile game **Cookie Cats** affects player behavior.
 
+## Contrubition
+
+[Hakan Yerdraç](https://github.com/hyerdrac)
+[Yiğit Taha Ak](https://github.com/ytafk)
+
 ## Project Overview
 
 - **Game:** Cookie Cats, a match-three puzzle game  
